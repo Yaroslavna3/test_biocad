@@ -1,0 +1,4 @@
+rdkit>=2024.9
+meeko>=0.7.1
+scipy
+gemmi

@@ -1,0 +1,5 @@
+.venv/
+vina_output/
+*.pdbqt
+__pycache__/
+*.py[cod]
